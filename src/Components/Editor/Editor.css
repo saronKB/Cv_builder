@@ -1,0 +1,189 @@
+.editor-pane {
+    background: var(--bg-surface);
+    border-right: 1px solid var(--border-subtle);
+    padding: 20px;
+    overflow-y: auto;
+    height: calc(100vh - 64px);
+}
+
+.editor-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 20px;
+    background: var(--bg-app);
+    padding: 4px;
+    border-radius: 8px;
+}
+
+.tab {
+    padding: 8px;
+    background: transparent;
+    border: none;
+    color: var(--ink-secondary);
+}
+
+.tab.active {
+    background: var(--bg-surface);
+    color: var(--ink-primary);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.card {
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    background: var(--bg-surface);
+}
+
+.card h3 {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 12px;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.card-header h3 {
+    margin-bottom: 0;
+}
+
+.hint {
+    font-size: 12.5px;
+    color: var(--ink-secondary);
+    margin-bottom: 14px;
+}
+
+.editor-pane input,
+.editor-pane textarea,
+.editor-pane select {
+    width: 100%;
+    padding: 9px 11px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--ink-primary);
+    background: #fafafa;
+}
+
+.editor-pane input:focus,
+.editor-pane textarea:focus,
+.editor-pane select:focus {
+    outline: none;
+    border-color: var(--ink-primary);
+    background: #ffffff;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.entry-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 12px;
+    margin-top: 12px;
+    border-top: 1px dashed var(--border-subtle);
+}
+
+.entry-box:first-of-type {
+    border-top: none;
+    padding-top: 0;
+    margin-top: 0;
+}
+
+.btn-small {
+    background: var(--bg-app);
+    color: var(--ink-primary);
+    border: 1px solid var(--border-subtle);
+    padding: 4px 10px;
+    font-size: 12px;
+}
+
+.btn-small:hover {
+    border-color: var(--ink-primary);
+}
+
+.btn-remove {
+    background: transparent;
+    color: var(--ink-secondary);
+    border: none;
+    font-size: 12px;
+    text-decoration: underline;
+    align-self: flex-end;
+}
+
+.full-width {
+    width: 100%;
+}
+
+.topic-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.topic-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13.5px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.checkbox-label input[type='checkbox'] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--ink-primary);
+}
+
+.reorder-btns {
+    display: flex;
+    gap: 4px;
+}
+
+.reorder-btns button {
+    padding: 2px 8px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-app);
+}
+
+.reorder-btns button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.custom-topic-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+@media (max-width: 1100px) {
+    .editor-pane {
+        height: auto;
+    }
+}
