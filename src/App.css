@@ -1,5 +1,5 @@
 :root {
-    --bg-app: #f4f4f5;
+    --bg-app: #ffffff;
     --bg-surface: #ffffff;
     --ink-primary: #09090b;
     --ink-secondary: #52525b;
@@ -13,11 +13,18 @@
     padding: 0;
 }
 
-body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    background-color: var(--bg-app);
+html,
+body,
+#root {
+    background-color: #ffffff !important;
     color: var(--ink-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     line-height: 1.5;
+    min-height: 100vh;
+    width: 100%;
+    max-width: none !important;
+    border: none !important;
+    text-align: left !important;
 }
 
 button {
@@ -41,7 +48,7 @@ button {
 }
 
 .btn-ghost {
-    background: transparent;
+    background: #ffffff;
     color: var(--ink-primary);
     border: 1px solid var(--border-subtle);
     padding: 8px 14px;
@@ -55,9 +62,9 @@ button {
     display: grid;
     grid-template-columns: 460px 1fr;
     min-height: calc(100vh - 64px);
+    background-color: #fafafa;
 }
 
-/* Global Print Overrides */
 @media print {
     body {
         background: #ffffff;
@@ -69,6 +76,7 @@ button {
 
     .workspace {
         display: block;
+        background: #ffffff;
     }
 }
 
